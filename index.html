@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2 Player Pong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div>
+      P1: <span id="p1Score">0</span> |
+      P2: <span id="p2Score">0</span> 
+    </div>
+
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="startBtn" type="button">Start Match</button>
+    <button id="replayBtn" type="button">Replay</button>
+
+
+  </div>
+
+  <canvas id="game" width="800" height="400"></canvas>
+  <div id="winner"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

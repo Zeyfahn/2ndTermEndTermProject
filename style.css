@@ -1,0 +1,53 @@
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.top-bar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+span {
+  color: #00ffd5;
+  font-weight: bold;
+}
+
+select, button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+select {
+  background: #00ffd5;
+}
+
+button {
+  background: linear-gradient(45deg, #ff0080, #ff8c00);
+  color: white;
+}
+
+canvas {
+  background: radial-gradient(circle, #000428, #004e92);
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 255, 213, 0.6);
+}
+
+#winner {
+  margin-top: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffea00;
+}
