@@ -41,7 +41,4 @@ The first player to reach **21 points** wins.
 - Collision physics calculate realistic bounce angles
 - Game state is managed using simple flags (paused, running, game over)
 
----
-
-## 📁 Project Structure
 
